@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VELN — New Season</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Syncopate:wght@400;700&family=Jost:wght@200;300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- NAV -->
+<nav id="mainNav">
+  <a href="#" class="nav-logo">VELN</a>
+  <button class="mobile-menu-toggle" id="mobileMenuToggle" type="button" aria-label="Open navigation menu" aria-controls="navLinks" aria-expanded="false">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#">New In</a></li>
+    <li><a href="#">Women</a></li>
+    <li><a href="#">Men</a></li>
+    <li><a href="#">Collections</a></li>
+    <li><a href="#">Story</a></li>
+  </ul>
+  <div class="nav-actions">
+    <a href="#">Search</a>
+    <a href="#">Account</a>
+    <a href="#" class="cart-btn">Bag (0)</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-left">
+    <div class="hero-left-bg"></div>
+    <div class="hero-line"></div>
+    <p class="hero-eyebrow">SS 2026 Collection</p>
+    <h1 class="hero-title">Dressed<br>in <em>Still</em><br>Water</h1>
+    <p class="hero-desc">Garments shaped by restraint. Each piece carries the weight of considered silence — cut for those who speak through fabric.</p>
+    <div class="hero-cta">
+      <a href="#" class="btn-primary">Explore Collection</a>
+      <a href="#" class="btn-ghost">Look Book</a>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+      <span class="scroll-text">Scroll</span>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-image-placeholder">
+      <span class="hero-img-text">V</span>
+    </div>
+    <div class="hero-badge">
+      <div class="badge-inner">NEW<br>SEASON<br>2026</div>
+    </div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker">
+  <div class="ticker-track">
+    <span class="ticker-item"><span class="ticker-dot"></span>Free shipping on orders over $200</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Sustainably sourced materials</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>New SS26 drops weekly</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Complimentary gift wrapping</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>30-day returns</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Free shipping on orders over $200</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Sustainably sourced materials</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>New SS26 drops weekly</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Complimentary gift wrapping</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>30-day returns</span>
+  </div>
+</div>
+
+<!-- FEATURED COLLECTION -->
+<section class="featured">
+  <div class="featured-header reveal">
+    <div>
+      <p class="section-eyebrow">New Arrivals</p>
+      <h2 class="featured-title">The <em>Essential</em><br>Wardrobe</h2>
+    </div>
+    <a href="#" class="view-all">View All →</a>
+  </div>
+  <div class="products-grid">
+    <div class="product-card reveal reveal-delay-1">
+      <div class="product-image">
+        <div class="product-img-fill prod-bg-1">
+          <span class="product-label-large">01</span>
+        </div>
+        <div class="product-tag">New</div>
+        <div class="product-quick-add">Quick Add</div>
+      </div>
+      <h3 class="product-name">Linen Drift Coat</h3>
+      <div class="product-meta">
+        <span class="product-material">Linen · Sand</span>
+        <span class="product-price">$485</span>
+      </div>
+    </div>
+    <div class="product-card reveal reveal-delay-2">
+      <div class="product-image">
+        <div class="product-img-fill prod-bg-2">
+          <span class="product-label-large">02</span>
+        </div>
+        <div class="product-tag">Best Seller</div>
+        <div class="product-quick-add">Quick Add</div>
+      </div>
+      <h3 class="product-name">Wool Shelter Jacket</h3>
+      <div class="product-meta">
+        <span class="product-material">Merino · Onyx</span>
+        <span class="product-price">$640</span>
+      </div>
+    </div>
+    <div class="product-card reveal reveal-delay-3">
+      <div class="product-image">
+        <div class="product-img-fill prod-bg-3">
+          <span class="product-label-large">03</span>
+        </div>
+        <div class="product-quick-add">Quick Add</div>
+      </div>
+      <h3 class="product-name">Cotton Void Trousers</h3>
+      <div class="product-meta">
+        <span class="product-material">Cotton · Ecru</span>
+        <span class="product-price">$295</span>
+      </div>
+    </div>
+    <div class="product-card reveal reveal-delay-4">
+      <div class="product-image">
+        <div class="product-img-fill prod-bg-4">
+          <span class="product-label-large">04</span>
+        </div>
+        <div class="product-quick-add">Quick Add</div>
+      </div>
+      <h3 class="product-name">Cashmere Still Knit</h3>
+      <div class="product-meta">
+        <span class="product-material">Cashmere · Slate</span>
+        <span class="product-price">$390</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDITORIAL -->
+<div class="editorial reveal">
+  <div class="editorial-accent"></div>
+  <div class="editorial-content">
+    <p class="section-eyebrow" style="color: var(--warm-mid);">The Story</p>
+    <h2 class="editorial-title">Clothes that <em>outlive</em> the season</h2>
+    <p class="editorial-body">We believe in fewer, better things. VELN was founded on a single idea: that clothing should feel inevitable — as if it could not have been made any other way. Each garment begins with the fabric.</p>
+    <a href="#" class="btn-primary">Our Philosophy</a>
+  </div>
+  <div class="editorial-image">
+    <span class="editorial-img-text">V</span>
+  </div>
+</div>
+
+<!-- CATEGORIES -->
+<section class="categories" style="margin-top: 120px;">
+  <div class="reveal" style="margin-bottom: 48px;">
+    <p class="section-eyebrow">Shop By</p>
+    <h2 class="featured-title">Browse <em>Categories</em></h2>
+  </div>
+  <div class="cat-grid reveal">
+    <div class="cat-card cat-card-large">
+      <div class="cat-bg cat-bg-1" style="height:100%"></div>
+      <div class="cat-label">
+        <h3 class="cat-name">Outerwear</h3>
+        <p class="cat-count">24 Pieces</p>
+      </div>
+    </div>
+    <div class="cat-card">
+      <div class="cat-bg cat-bg-2" style="height:100%"></div>
+      <div class="cat-label">
+        <h3 class="cat-name">Knitwear</h3>
+        <p class="cat-count">18 Pieces</p>
+      </div>
+    </div>
+    <div class="cat-card">
+      <div class="cat-bg cat-bg-3" style="height:100%"></div>
+      <div class="cat-label">
+        <h3 class="cat-name">Trousers</h3>
+        <p class="cat-count">12 Pieces</p>
+      </div>
+    </div>
+    <div class="cat-card">
+      <div class="cat-bg cat-bg-4" style="height:100%"></div>
+      <div class="cat-label">
+        <h3 class="cat-name">Shirts</h3>
+        <p class="cat-count">20 Pieces</p>
+      </div>
+    </div>
+    <div class="cat-card" style="background: var(--sand);">
+      <div class="cat-bg" style="height:100%; background: linear-gradient(145deg, #ddd4c0 0%, #b8a890 100%)"></div>
+      <div class="cat-label">
+        <h3 class="cat-name">Accessories</h3>
+        <p class="cat-count">15 Pieces</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats reveal">
+  <div class="stat-item">
+    <div class="stat-number">12<span>+</span></div>
+    <p class="stat-label">Years Crafting</p>
+  </div>
+  <div class="stat-item">
+    <div class="stat-number">94<span>%</span></div>
+    <p class="stat-label">Organic Materials</p>
+  </div>
+  <div class="stat-item">
+    <div class="stat-number">48</div>
+    <p class="stat-label">Countries Shipped</p>
+  </div>
+  <div class="stat-item">
+    <div class="stat-number">2<span>k+</span></div>
+    <p class="stat-label">Happy Customers</p>
+  </div>
+</div>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <div class="testimonials-header reveal">
+    <p class="section-eyebrow" style="text-align:center;">What They Say</p>
+    <h2 class="testimonials-title">Worn with <em>intention</em></h2>
+  </div>
+  <div class="reviews-track reveal">
+    <div class="review-card">
+      <div class="review-quote">"</div>
+      <p class="review-text">The Shelter Jacket has become the piece I reach for every single morning. It's the rare item that only gets better with time.</p>
+      <p class="review-author">— Maya T., London</p>
+    </div>
+    <div class="review-card">
+      <div class="review-quote">"</div>
+      <p class="review-text">I've never understood fashion until VELN. The proportions are unlike anything else out there right now. Truly considered work.</p>
+      <p class="review-author">— James W., New York</p>
+    </div>
+    <div class="review-card">
+      <div class="review-quote">"</div>
+      <p class="review-text">The linen coat is extraordinary. It hangs like a painting. I've been complimented every single day since it arrived.</p>
+      <p class="review-author">— Sofia A., Milan</p>
+    </div>
+  </div>
+</section>
+
+<!-- EMAIL SIGNUP -->
+<div class="email-section reveal">
+  <div class="email-content">
+    <h2 class="email-title">Join the inner circle</h2>
+    <p class="email-sub">Early access to new collections, private sales, and dispatches from our studio.</p>
+  </div>
+  <div class="email-form">
+    <input type="email" class="email-input" placeholder="Your email address">
+    <button class="email-submit">Subscribe</button>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div>
+      <div class="footer-brand-name">VELN</div>
+      <p class="footer-tagline">"Clothes that outlive<br>the season."</p>
+      <div class="footer-social">
+        <a href="#" class="social-icon">IG</a>
+        <a href="#" class="social-icon">TK</a>
+        <a href="#" class="social-icon">PT</a>
+        <a href="#" class="social-icon">FB</a>
+      </div>
+    </div>
+    <div>
+      <h4 class="footer-col-title">Shop</h4>
+      <ul class="footer-links">
+        <li><a href="#">New In</a></li>
+        <li><a href="#">Women</a></li>
+        <li><a href="#">Men</a></li>
+        <li><a href="#">Accessories</a></li>
+        <li><a href="#">Sale</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="footer-col-title">Company</h4>
+      <ul class="footer-links">
+        <li><a href="#">Our Story</a></li>
+        <li><a href="#">Sustainability</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Press</a></li>
+        <li><a href="#">Stockists</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="footer-col-title">Help</h4>
+      <ul class="footer-links">
+        <li><a href="#">Sizing Guide</a></li>
+        <li><a href="#">Shipping Info</a></li>
+        <li><a href="#">Returns</a></li>
+        <li><a href="#">Care Guide</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-copy">© 2026 VELN. All rights reserved.</p>
+    <div class="footer-legal">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+      <a href="#">Cookie Settings</a>
+    </div>
+  </div>
+</footer>
+
+<script src="./main.js"></script>
+
+
+</body>
+</html>
